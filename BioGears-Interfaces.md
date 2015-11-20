@@ -23,7 +23,7 @@ $.ajax({
     type: "POST",
     url: "http://128.2.7.38:23333/anesthesia_machine",
     // The key needs to match your method's input parameter (case-sensitive).
-    data: JSON.stringify({oxygen_fraction:0.5}),
+    data: JSON.stringify({oxygen_fraction:0.5, status: true}), //status could be "true" or "false" 
     contentType: "application/json; charset=utf-8",
     dataType: "json",
     success: function(data){alert(data);},
