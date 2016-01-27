@@ -21,6 +21,7 @@ append following code in this file:
     trustExitCode = false
     cmd = '<path to UnityYAMLMerge>' merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"
 ```
+remember to replace `<path to UnityYAMLMerge>` with the path of UnityYAMLMerge tool. (on my computer it is `/Applications/Unity/Unity.app/Contents/Tools/UnityYAMLMerge`).
 
 Open finder
 Applications -> Unity -> Right Click Unity -> Show Package Contents -> Contents ->  Tools
@@ -36,4 +37,4 @@ git pull origin master
 git mergetool
 ```
 
-git will try to merge automatically, if there is still conflict, p4merge will open. Choose the version you want and save the file.
+git will try to merge automatically, if there is still a conflict, p4merge will open. Choose the version you want and save the file.
