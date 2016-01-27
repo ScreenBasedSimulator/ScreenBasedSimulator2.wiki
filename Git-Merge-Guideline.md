@@ -3,7 +3,7 @@ This is the guideline of how to merge your local changes with remote github bran
 ### Step 1: Install p4merge
 open this link and download p4merge [https://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools](https://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools)
  
-![](https://capri.pc.cs.cmu.edu/wiki/files/download/c4b49efe-90d3-4f71-837f-ba4b136758dd)
+![](http://drive.google.com/uc?export=view&id=0B8_EiNFQwm1vXy1HTmwwS3NBcVk)
 
 After downloaded, open p4v.dmg, drag P4Merge to Applications
 
