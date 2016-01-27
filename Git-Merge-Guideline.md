@@ -1,11 +1,13 @@
-This is the guideline of how to merge your local changes with remote github branch.
+This is the guideline of how to merge your local changes with remote project branch. 
+
+In order to merge between different branches, we only need to sync **/Assets** and **/ProjectSettings** under project directory, and ignore other automatic generated files(See [gitignore](https://github.com/ScreenBasedSimulator/mergeTest/blob/master/.gitignore) file for more information). Besides, we also need to set up our merge tool to let unity handle conflicts from different users.
 
 ### Step 1: Install p4merge
 open this link and download p4merge [https://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools](https://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools)
  
 ![](https://github.com/wangyifu/wangyifu.github.com/blob/master/screenshot.png)
 
-After downloaded, open p4v.dmg, drag P4Merge to Applications
+Open p4v.dmg, drag P4Merge to Applications
 
 ### Step 2: Setting Environment
 open your project directory
